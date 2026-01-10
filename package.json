@@ -18,7 +18,7 @@
   "dependencies": {
     "express-load": "^1.1.16",
     "fs": "0.0.1-security",
-    "mongoose": "^5.3.9",
+    "mongoose": "^6.13.6",
     "mosca": "^2.8.3",
     "nodejs-websocket": "^1.7.1"
   }
